@@ -47,5 +47,7 @@
 
 ### Photo and video / Фото та відео
 
+![Screenshot з монітору](media/monitor.png)
+
 [Переглянути відео роботи схеми](media/hw_1.3.2.mp4)
 
